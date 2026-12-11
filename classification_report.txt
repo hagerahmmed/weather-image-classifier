@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+      cloudy      0.927     0.905     0.916        42
+       foggy      0.915     0.977     0.945        44
+       rainy      0.951     0.951     0.951        41
+       shine      0.971     0.944     0.958        36
+     sunrise      1.000     0.980     0.990        50
+
+    accuracy                          0.953       213
+   macro avg      0.953     0.952     0.952       213
+weighted avg      0.954     0.953     0.953       213
